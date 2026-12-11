@@ -1,4 +1,4 @@
-"""The time zone. From graph-mcp's test_cli.py (time zone) and test_server.py (parse_local via mail_list)."""
+"""The time zone."""
 
 from __future__ import annotations
 

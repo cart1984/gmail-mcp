@@ -1,7 +1,4 @@
-"""Turning files into text, in memory: Word, Excel, PowerPoint, PDF, HTML and more, with MarkItDown.
-
-From graph-mcp's graph.py (its second half), plus `tidy` and the Excel and empty-PDF handling in `to_text`.
-"""
+"""Turning files into text, in memory: Word, Excel, PowerPoint, PDF, HTML and more, with MarkItDown."""
 
 from __future__ import annotations
 

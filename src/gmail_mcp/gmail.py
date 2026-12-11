@@ -1,6 +1,6 @@
 """A Gmail API client that can only read: it has no method other than GET.
 
-Like graph-mcp's Graph client: one GET per call, retried once on a timeout, errors turned into readable messages.
+One GET per call, retried once on a timeout, errors turned into readable messages.
 """
 
 from __future__ import annotations

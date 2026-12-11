@@ -3,8 +3,6 @@
 The sign-in holds a refresh token, so it lives in the OS keychain where there is one (macOS Keychain, Windows
 Credential Manager, Secret Service on Linux desktops). In containers and on headless servers, where there is no
 keychain, it falls back to a file readable only by the owner.
-
-From graph-mcp's auth.py, unchanged except for the names.
 """
 
 from __future__ import annotations

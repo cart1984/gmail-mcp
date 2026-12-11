@@ -1,7 +1,7 @@
 """The time zone every date is shown and given in.
 
-From graph-mcp: `system_timezone` and `resolve_timezone` from its cli.py, `parse_local` from its server.py, unchanged
-except for the setting's name. New: `from_epoch_ms` and `when`, for Gmail's times.
+`system_timezone` and `resolve_timezone` find it, `parse_local` reads a date in it, and `from_epoch_ms` and `when`
+turn Gmail's times into it.
 """
 
 from __future__ import annotations

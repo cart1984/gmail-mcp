@@ -1,4 +1,4 @@
-"""Where the sign-in is kept. From graph-mcp's test_auth.py (its store tests)."""
+"""Where the sign-in is kept."""
 
 from __future__ import annotations
 
@@ -66,7 +66,7 @@ def test_file_store_concurrent_saves(tmp_path: Path) -> None:
     store = FileStore(tmp_path / "cache.json")
     payloads = [f'{{"n": {i}}}' for i in range(20)]
     with ThreadPoolExecutor(max_workers=20) as pool:
-        list(pool.map(store.save, payloads))  # graph-mcp's bug: every save renamed the same .tmp file
+        list(pool.map(store.save, payloads))  # with one shared .tmp name, saves renamed each other's file away
     assert store.load() in payloads
     assert [p.name for p in tmp_path.iterdir()] == ["cache.json"]  # no temp files left behind
     assert stat.S_IMODE(store.path.stat().st_mode) == 0o600

@@ -1,4 +1,4 @@
-"""File conversion. From graph-mcp's test_graph.py (its second half)."""
+"""File conversion."""
 
 from __future__ import annotations
 
