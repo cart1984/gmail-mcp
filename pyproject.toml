@@ -1,6 +1,6 @@
 [project]
 name = "gmail-mcp"
-version = "0.1.0"
+version = "0.2.0"
 description = "A read-only MCP server for Gmail: search, list and read messages, threads and attachments."
 readme = "README.md"
 authors = [{ name = "cart1984" }]
